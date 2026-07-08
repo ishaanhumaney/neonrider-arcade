@@ -36,9 +36,6 @@ If you want to view it on your local machine, clone the repository or download t
 
 ```text
 neonrider-arcade/
-├── .github/
-│   └── workflows/
-│       └── ci.yml       # Automates code structure validation
 ├── .gitignore           # Strips system metadata
 ├── LICENSE              # MIT Open-Source Authorization
 ├── README.md            # Technical documentation
