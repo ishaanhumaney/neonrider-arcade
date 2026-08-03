@@ -1,6 +1,6 @@
 # NeonRider Arcade
 
-A pure frontend rendering of a retro 1980s arcade cabinet shell built entirely out of semantic HTML5 and vanilla CSS3. This interface uses advanced CSS transformation matrices, 3D perspective distortion, flickering neon text drops, and custom scanline overlays to accurately replicate a classic physical CRT gaming machine completely inside a modern browser window.
+A pure-frontend rendering of a retro 1980s arcade cabinet shell built entirely out of semantic HTML5 and vanilla CSS3. This interface uses advanced CSS transformation matrices, 3D perspective distortion, flickering neon text drops, and custom scanline overlays to accurately replicate a classic physical CRT gaming machine completely inside a modern browser window.
 
 ## Overview & Value Proposition
 
